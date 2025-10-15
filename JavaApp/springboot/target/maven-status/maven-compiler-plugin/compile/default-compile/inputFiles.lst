@@ -1,0 +1,13 @@
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/DemoApplication.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/config/CustomUserDetailsService.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/config/SecurityConfig.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/controller/AuthController.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/controller/EmployeeController.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/controller/RoleController.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/controller/TicketController.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/model/Employee.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/model/Role.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/model/Ticket.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/repository/EmployeeRepository.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/repository/RoleRepository.java
+/Users/trishavalladolid/Desktop/Exist/JavaApp/springboot/src/main/java/com/trishacodes/demo/repository/TicketRepository.java
